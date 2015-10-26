@@ -1,4 +1,4 @@
-Welcome to the powerarrow installation tutorial!
+Welcome to the powerarrow dependencies installation tutorial!
 
 Hello. I decided to write this tutorial based on my experience on how to set powerarrow's dependencies. This will not teach you how to modify the layout provided by powerarrow. If you're interested, check the [awesome wiki](http://awesome.naquadah.org/wiki/Main_Page): you will find some basis on lua language, package descriptions and other things (you will also find user layouts like this one as well).
 
