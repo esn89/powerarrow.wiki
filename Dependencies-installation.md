@@ -1,5 +1,3 @@
-## Welcome to the powerarrow dependencies installation tutorial!
-
 Hello. I decided to write this tutorial based on my experience on how to set _powerarrow's dependencies_. This will not teach you how to modify the layout provided by powerarrow. If you're interested, check the [awesome wiki](http://awesome.naquadah.org/wiki/Main_Page): you will find some basis on _lua language_, _package descriptions_ and other things (you will also find user layouts like this one as well).
 
 You'll need [awesome](http://awesome.naquadah.org/download/) and two packages: **Lua-oocairo** and [Vicious](http://awesome.naquadah.org/wiki/Vicious#Getting_Vicious). Follow the steps in these links.
@@ -12,7 +10,7 @@ once git is installed:
 
 `git clone https://github.com/esn89/powerarrow.git && cd powerarrow/ && cp -R awesome ~/.config/`
 
-We're almost done! Well not quite, because **Lua-oocairo** is the only remaining. This is where things get complicated: **Lua-oocairo** was normally provided on the _Arch User Repository_. By luck, we can find its **git** [here](https://github.com/awesomeWM/oocairo).  
+**Lua-oocairo** is the only remaining. This is where things get complicated: **Lua-oocairo** can be found here [here](https://github.com/awesomeWM/oocairo).  
 First, **return** to your home directory:  
 
 `cd`  
