@@ -1,25 +1,32 @@
-Welcome to the powerarrow dependencies installation tutorial!
+## Welcome to the powerarrow dependencies installation tutorial!
 
-Hello. I decided to write this tutorial based on my experience on how to set powerarrow's dependencies. This will not teach you how to modify the layout provided by powerarrow. If you're interested, check the [awesome wiki](http://awesome.naquadah.org/wiki/Main_Page): you will find some basis on lua language, package descriptions and other things (you will also find user layouts like this one as well).
+Hello. I decided to write this tutorial based on my experience on how to set _powerarrow's dependencies_. This will not teach you how to modify the layout provided by powerarrow. If you're interested, check the [awesome wiki](http://awesome.naquadah.org/wiki/Main_Page): you will find some basis on lua language, package descriptions and other things (you will also find user layouts like this one as well).
 
-You'll need [awesome](http://awesome.naquadah.org/download/) and two packages: Lua-oocairo and [Vicious](http://awesome.naquadah.org/wiki/Vicious#Getting_Vicious).
+You'll need [awesome](http://awesome.naquadah.org/download/) and two packages: **Lua-oocairo** and [Vicious](http://awesome.naquadah.org/wiki/Vicious#Getting_Vicious).
 
-I recommand to `clone` powerarrow with the `git` package(if you don't have it `sudo apt-get install git`):  
+I recommand to clone powerarrow with the git package: (if you don't have it `sudo apt-get install git`)  
 `git clone https://github.com/esn89/powerarrow.git && cd powerarrow/ && cp -R awesome ~/.config/`
 
 We're almost done! Well not quite, because Lua-oocairo is the only remaining. This is where things get complicated:  
-Lua-oocairo was normally provided on the Arch User Repository. By luck, we can find its git [here](https://github.com/awesomeWM/oocairo).  
-First, return to your home directory: `cd`  
-Clone Lua-oocairo: `git clone "https://github.com/awesomeWM/oocairo.git`and go in the oocairo directory you just downloaded: `cd oocairo`  
-In theory, you'll just to do the three steps `./configure && make && sudo make install`, but most of the time it's fucked up.  
-Thanks to o11c who gave this [powerful answer](http://unix.stackexchange.com/questions/158960/can-not-run-configure-command-no-such-file-or-directory): `autoreconf -i`. This will generate a configure script to make whatever work after that.  
+Lua-oocairo was normally provided on the _Arch User Repository_. By luck, we can find its git [here](https://github.com/awesomeWM/oocairo).  
+First, return to your home directory: `cd` 
+Clone Lua-oocairo: `git clone "https://github.com/awesomeWM/oocairo.git`  
+and go in the oocairo directory you just downloaded: `cd oocairo`  
+In theory, you'll just to do the three steps  
+`./configure && make && sudo make install`  
+but most of the time it's fucked up.  
+Thanks to o11c who gave this [powerful answer](http://unix.stackexchange.com/questions/158960/can-not-run-configure-command-no-such-file-or-directory):  
+`autoreconf -i`  
+This will generate a configure script to make whatever work after that.  
 You'll now need to create links for `pkg-build` on lua and cairo for `./configure`
-If you don't have them installed: `sudo apt-get install lua5.2 libcairo2-dev`
+If you don't have them installed:  
+`sudo apt-get install lua5.2 libcairo2-dev`
 
-Following instructions consider your pkgconfig directory (where pkg-config checks for .pc files) is in /usr/lib/pkgconfig (The path I have in my Ubuntu)
+Following instructions consider your pkgconfig directory (where pkg-config checks for .pc files) is in /usr/lib/pkgconfig (The path I have in my Ubuntu)  
 The Lua link can be created by adding to /usr/lib/pkgconfig the lua.pc file (source [here](http://www.linuxfromscratch.org/blfs/view/svn/general/lua.html)):
 
-`nano /usr/lib/pkgconfig/lua.pc` and insert the following:
+`nano /usr/lib/pkgconfig/lua.pc`  
+and insert the following:  
 
     V=5.2
     R=5.2
@@ -40,7 +47,7 @@ The Lua link can be created by adding to /usr/lib/pkgconfig the lua.pc file (sou
     Version: ${R}
     Requires: 
     Libs: -L${libdir} -llua -lm
-    Cflags: -I${includedir}`
+    Cflags: -I${includedir}
 
 Finally, for cairo.pc, we need to do as the following (source [here](http://stackoverflow.com/questions/22100213/package-cairo-was-not-found-in-the-pkg-config-search-path-node-j-s-install-canv), answer by Piyush Dholariya):  
 `locate cairo.pc && export PKG_CONFIG_PATH=/usr/lib/pkgconfig`
