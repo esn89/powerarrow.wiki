@@ -10,7 +10,7 @@ once git is installed:
 
 `git clone https://github.com/esn89/powerarrow.git && cd powerarrow/ && cp -R awesome ~/.config/`
 
-**Lua-oocairo** is the only remaining. This is where things get complicated: **Lua-oocairo** can be found here [here](https://github.com/awesomeWM/oocairo) ([AUR link](https://aur.archlinux.org/packages/lua-oocairo-git/))
+**Lua-oocairo** is the only remaining. This is where things get complicated: **Lua-oocairo** can be found [here](https://github.com/awesomeWM/oocairo) ([AUR link](https://aur.archlinux.org/packages/lua-oocairo-git/))
 First, **return** to your home directory:  
 
 `cd`  
