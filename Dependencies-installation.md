@@ -4,14 +4,19 @@ Hello. I decided to write this tutorial based on my experience on how to set _po
 
 You'll need [awesome](http://awesome.naquadah.org/download/) and two packages: **Lua-oocairo** and [Vicious](http://awesome.naquadah.org/wiki/Vicious#Getting_Vicious).
 
-I recommand to clone powerarrow with the git package: (if you don't have it `sudo apt-get install git`)  
+I _really recommand_ to clone powerarrow with the **git** package. If you don't have the **git package**, first do:  
+`sudo apt-get install git`  
+once git is installed:  
 `git clone https://github.com/esn89/powerarrow.git && cd powerarrow/ && cp -R awesome ~/.config/`
 
-We're almost done! Well not quite, because Lua-oocairo is the only remaining. This is where things get complicated:  
-Lua-oocairo was normally provided on the _Arch User Repository_. By luck, we can find its git [here](https://github.com/awesomeWM/oocairo).  
-First, return to your home directory: `cd` 
-Clone Lua-oocairo: `git clone "https://github.com/awesomeWM/oocairo.git`  
+We're almost done! Well not quite, because **Lua-oocairo** is the only remaining. This is where things get complicated:  
+**Lua-oocairo** was normally provided on the _Arch User Repository_. By luck, we can find its **git** [here](https://github.com/awesomeWM/oocairo).  
+First, return to your home directory:  
+`cd`  
+Clone Lua-oocairo:  
+`git clone "https://github.com/awesomeWM/oocairo.git`  
 and go in the oocairo directory you just downloaded: `cd oocairo`  
+
 In theory, you'll just to do the three steps  
 `./configure && make && sudo make install`  
 but most of the time it's fucked up.  
